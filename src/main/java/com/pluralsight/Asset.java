@@ -11,6 +11,7 @@ public class Asset {
         this.originalCost = originalCost;
     }
 
+    //getters and setters
     public String getDescription() {
         return description;
     }
@@ -35,6 +36,7 @@ public class Asset {
         this.originalCost = originalCost;
     }
 
+    //methods
     public double getValue(){
         return originalCost;
     }
